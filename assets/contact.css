@@ -1,0 +1,182 @@
+.footers {
+    margin-top: 5rem;
+    background-color: var(--light-beige);
+}
+
+.footers .box-container .Contactus {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
+    gap: 3rem;
+}
+
+.footers .box-container .Contactus .Memorylogo {
+    color: var(--brown);
+    padding: 20% 20%;
+}
+
+.footers .box-container .Contactus .Memorylogo .fas.fa-brands.fa-pagelines {
+    color: var(--green);
+    padding-right: 1rem;
+    font-size: 4rem;
+}
+
+.footers .box-container .Contactus .Memorylogo .logo {
+    font-family: Monoton;
+    font-size: 30px;
+    text-decoration: none;
+    color: var(--brown);
+}
+
+.footers .box-container .Contact {
+    font-size: 1rem;
+    padding: 2rem 0 1rem 0;
+}
+
+.footers .box-container .Contact a {
+    text-decoration: none;
+    display: block;
+    font-size: 2rem;
+    color: var(--brown);
+    padding: 2rem 0;
+    font-family: Futura;
+    font-weight: bold;
+    padding-right: .5rem;
+}
+
+.footers .box-container .Contact a i {
+    padding-right: 5rem;
+    display: block;
+    font-size: 1.5rem;
+    color: var(--green);
+}
+
+
+.footers .box-container .intro {
+    margin-top: 2rem;
+}
+
+.footers .box-container .intro a {
+    text-decoration: none;
+    display: flex;
+    font-size: 2.5rem;
+    color: var(--brown);
+    padding: 1rem 0;
+    font-family: Futura;
+    font-weight: bold;
+    padding-right: .3rem;
+}
+
+
+/* Mobile: width < 740px */
+@media only screen and (max-width: 46.1875em) {
+    .footers .box-container .Contactus .Memorylogo {
+        color: var(--brown);
+        padding: 20% 0%;
+        margin-top: 15rem;
+    }
+
+    .footers .box-container .Contactus .Memorylogo .fas.fa-brands.fa-pagelines {
+        color: var(--green);
+        padding-right: 1rem;
+        font-size: 1rem;
+    }
+
+    .footers .box-container .Contactus .Memorylogo .logo {
+        font-family: Monoton;
+        font-size: 10px;
+        text-decoration: none;
+        color: var(--brown);
+    }
+
+    .footers .box-container .Contact {
+        font-size: 1rem;
+        padding-top: 1rem;
+    }
+
+    .footers .box-container .Contact a {
+        text-decoration: none;
+        display: flex;
+        font-size: 1rem;
+        color: var(--brown);
+        font-family: Futura;
+        font-weight: bold;
+        padding-right: 2px;
+    }
+
+    .footers .box-container .Contact a i {
+        padding-right: 1rem;
+        display: flex;
+        font-size: 1rem;
+        color: var(--green);
+    }
+
+    .footers .box-container .intro {
+        margin-top: 2rem;
+    }
+
+    .footers .box-container .intro a {
+        text-decoration: none;
+        display: flex;
+        font-size: 1rem;
+        color: var(--brown);
+        padding: 1rem 0;
+        font-family: Futura;
+        font-weight: bold;
+        padding-right: .2rem;
+    }
+
+
+}
+
+/* Tablet: width >= 740px and width < 1024px */
+@media only screen and (min-width: 46.25em) and (max-width: 63.9375em) {
+    .footers .box-container .Contactus .Memorylogo {
+        padding-left: 50px;
+    }
+
+    .footers .box-container .Contactus .Memorylogo .fas.fa-brands.fa-pagelines {
+        font-size: 1.5rem;
+    }
+    .footers .box-container .Contactus .Memorylogo .logo {
+        font-family: Monoton;
+        font-size: 1.5rem;
+        text-decoration: none;
+        color: var(--brown);}
+
+    .footers .box-container .Contact a {
+        font-size: 1.2rem;
+        padding: 1rem;
+        display: flex;
+    }
+
+    .footers .box-container .intro a {
+        font-size: 1.2rem;
+        padding-left: .3rem;
+    }
+}
+
+@media only screen and (min-width: 64em) and (max-width: 80em) {
+    .footers .box-container .Contactus .Memorylogo {
+        padding-left: 30px;
+    }
+
+    .footers .box-container .Contactus .Memorylogo .fas.fa-brands.fa-pagelines {
+        font-size: 1.5rem;
+    }
+    .footers .box-container .Contactus .Memorylogo .logo {
+        font-family: Monoton;
+        font-size: 1.7rem;
+        text-decoration: none;
+        color: var(--brown);
+    }
+    .footers .box-container .Contact a {
+        display: flex;
+        font-size: 1.5rem;
+    }
+
+    .footers .box-container .intro a {
+        font-size: 1.2rem;
+        padding-left: .3rem;
+    }
+
+}

@@ -1,0 +1,123 @@
+:root {
+    --green: #50745f;
+    --light-green: #90ac8e;
+    --brown: #845551;
+    --beige: #ddd7bf;
+    --light-beige: #f1efe5;
+    --box-shadow: 0 .5rem 3rem rgba(0,0,0,.1);
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: Monoton;
+    src: url(/Web/fonts/Monoton-Regular.ttf);
+}
+
+@font-face {
+    font-family: Futura;
+    src: url(/Web/fonts/Futura\ Book\ font.ttf);
+}
+
+@font-face {
+    font-family: Lulo;
+    src: url(/Web/fonts/Lulo\ Clean\ One.otf);
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: url(/Web/assets/logo/Background0713.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.search-bar {
+    padding: 10px;
+    font-size: 4rem;
+    border: 2px solid var(--light-green);
+    border-radius: 30px;
+    width: 700px; /* Increased width */
+    box-sizing: border-box;
+    outline: none;
+    font-family: Futura;
+    color: var(--green);
+}
+
+.search-bar::placeholder {
+    color: var(--green);
+}
+
+.search-bar:focus {
+    border-color: var(--green);
+}
+
+.search-button {
+    background-color: var(--green);
+    color: var(--beige);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-left: -80px;
+    font-family: Futura;
+}
+
+.search-button i {
+    font-size: 2rem;
+}
+
+.search-results {
+    margin: 20px;
+    font-family: Futura;
+    font-size: 2rem;
+    color: #845551;
+}
+
+/* Mobile: width < 740px */
+@media only screen and (max-width: 46.1875em) {
+    .search-bar {
+        width: 100%;
+        font-size: 4rem;
+    }
+    .search-button {
+        width: auto;
+        padding: 10px 15px;
+        margin-left: -60px;
+    }
+    .search-button i {
+        font-size: 1.5rem;
+    }
+}
+
+/* Tablet: width >= 740px and width < 1024px */
+@media only screen and (min-width: 46.25em) and (max-width: 63.9375em) {
+    .search-bar {
+        width: 100%;
+        font-size: 6rem;
+    }
+    .search-button {
+        width: auto;
+        padding: 10px 15px;
+        margin-left: -80px;
+    }
+    .search-button i {
+        font-size: 4rem;
+    }
+}

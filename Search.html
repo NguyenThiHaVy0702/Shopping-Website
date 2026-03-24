@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>0713 Memory</title>
+    <link rel="stylesheet" href="/Web/assets/search.css">
+    <link rel="stylesheet" href="/Web/assets/main.css">
+    <link rel="stylesheet" href="/Web/assets/fontawesome-free-6.6.0-web/fontawesome-free-6.6.0-web/css/all.min.css">
+    <link rel="icon" href="/Web/assets/logo/0713.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search..." class="search-bar">
+            <button type="submit" id="search-button" class="search-button"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="search-results" id="search-results"></div>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchButton = document.getElementById('search-button');
+            const searchInput = document.getElementById('search-input');
+            const searchResults = document.getElementById('search-results');
+            searchButton.addEventListener('click', function() {
+                const query = searchInput.value;
+                searchResults.innerHTML = `${query}`;
+            });
+        });
+    </script>
+</body>
+</html>
